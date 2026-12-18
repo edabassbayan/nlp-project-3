@@ -1,0 +1,82 @@
+[
+  {
+    "chunk": 1,
+    "summary": "The Internet has become a significant contributor to the U.S. economy, generating 6% of the gross national product through intellectual property laws. However, the free flow of information has led to significant copyright and trademark infringement, with nearly 24% of all Internet traffic being infringing. The U.S. Government Accountability Office warns that it is difficult to precisely quantify the economy-wide impacts of piracy, but it is believed to be a serious problem. Proposed legislative measures include the PROTECT IP Act and the Stop Online Piracy Act, which aim to hold foreign websites accountable for piracy and counterfeiting, and authorize new enforcement mechanisms against domestic sites that facilitate infringing activities."
+  },
+  {
+    "chunk": 2,
+    "summary": "The DMCA's safe harbor provisions protect service providers from liability for copyright infringement, but they do not provide absolute immunity. The PRO-IP Act, a proposal, strengthens existing forfeiture provisions for criminal copyright infringement and trademark counterfeiting, allowing for the seizure and forfeiture of domain names used for criminal activity."
+  },
+  {
+    "chunk": 3,
+    "summary": "ICE seized 350 domain names associated with Internet piracy, with 116 being forfeited to the U.S. government. The seizure process requires probable cause determination by a federal magistrate judge, and owners can challenge the decision through a petition or directly with the law enforcement agency. The Anticybersquatting Consumer Protection Act (ACPA) provides remedies against domain name abuse, including lawsuits for trademark dilution and anticybersquatting, and allows for in rem actions against infringing domain names. The Unlawful Internet Gambling Enforcement Act (UIGEA) prohibits gambling-related businesses from accepting certain payments for unlawful Internet gambling, subjecting violators to fines and imprisonment."
+  },
+  {
+    "chunk": 4,
+    "summary": "The U.S. Congress has passed several laws aimed at regulating Internet gambling and combating illegal drug trafficking, including the UIGEA, the Ryan Haight Act, and the PROTECT IP Act."
+  },
+  {
+    "chunk": 5,
+    "summary": "Senator Wyden placed a hold on the PROTECT IP Act, indicating his intention to object to any unanimous consent request to proceed. The Senate Judiciary Committee held a hearing on June 22, 2011, to discuss oversight of intellectual property law enforcement efforts. On July 22, 2011, Senator Leahy filed a written report. On December 17, 2011, Senator Reid presented a cloture motion on a motion to proceed to S. 968, the PROTECT IP Act, with a roll call vote scheduled for January 24, 2012."
+  },
+  {
+    "chunk": 6,
+    "summary": "The PROTECT IP Act would allow the Attorney General to file a civil action against individuals or entities that register or operate websites dedicated to infringing activities, with the potential for a federal court to issue temporary restraining orders, preliminary injunctions, or injunctions against domain names used in the United States to access such sites. This provision is intended to protect U.S. intellectual property rights."
+  },
+  {
+    "chunk": 7,
+    "summary": "The PROTECT IP Act allows a qualifying plaintiff to bring an action for injunctive relief against any party receiving a court order that knowingly and willfully fails to comply with such order. The Attorney General must provide notice of the alleged violation and intent to proceed under the act to the registrant of the domain name or to the owner/operator of the Internet site."
+  },
+  {
+    "chunk": 8,
+    "summary": "The PROTECT IP Act, introduced as SOPA, provides immunity from liability to domain name registries, registrars, financial transaction providers, search engines, and Internet advertising services when they refuse to provide services to \"infringing Internet sites that endanger the public health.\" The Attorney General can initiate actions against foreign infringing sites, and federal district courts can issue temporary restraining orders, preliminary injunctions, or injunctions against registrants or owners of such sites. Service providers must take technical measures to prevent access to foreign infringing sites and prevent domain names from resolving to their IP addresses."
+  },
+  {
+    "chunk": 9,
+    "summary": "The proposed law, SOPA, requires internet service providers to take technical measures within 5 days of receiving a court order to prevent foreign infringing sites from being linked, served as a direct hypertext link, or completing payment transactions involving customers in the United States. The law also allows for the Attorney General to bring an action for injunctive relief against entities that knowingly provide circumvention or bypassing of measures taken by the parties receiving the court order."
+  },
+  {
+    "chunk": 10,
+    "summary": "The U.S. Copyright Office has proposed a law, SOPA, which would allow copyright holders to notify payment network providers and Internet advertising services if their sites are dedicated to the theft of U.S. property. These providers must take technical measures to prevent payment transactions or advertisements from involving sites dedicated to theft. If a counter notification is filed, the copyright holder can sue for injunctive relief, and if the court finds probable cause, it can issue a cease and desist order."
+  },
+  {
+    "chunk": 11,
+    "summary": "SOPA would require courts to follow Rule 65 of the Federal Rules of Civil Procedure in deciding whether to issue injunctive relief, with the party that is the target of the injunction entitled to notice and an opportunity to be heard. An ex parte temporary restraining order may be granted if the party seeking the order satisfies the stringent requirements described above. SOPA provides immunity from liability to third parties for their actions taken to reasonably comply with the court order, and to service providers, payment network providers, Internet advertising services, Internet search engines, domain name registries, or domain name registrars, when they, in good faith and based on credible evidence, stop providing or refuse to provide services to \"an Internet site that endangers the public health.\""
+  },
+  {
+    "chunk": 12,
+    "summary": "The IPEC is required to submit a report to Congress examining whether notorious foreign infringers have attempted to or succeeded in accessing capital markets in the United States for funding or public offerings, and whether they should be prohibited from seeking to raise capital in the United States. Additionally, SOPA proposes to amend the criminal copyright statutes to authorize a maximum five-year prison sentence for willfully streaming copyrighted material without authorization, and to authorize misdemeanor and felony penalties for non-commercial willful public performances by means of digital transmission."
+  },
+  {
+    "chunk": 13,
+    "summary": "The PROTECT IP Act and SOPA, if enacted, would require the appointment of an intellectual property attaché to each U.S. embassy in a country, potentially leading to the seizure of websites dedicated to infringing activities. This measure is seen as a significant step in protecting intellectual property rights abroad, but it has raised concerns about the potential impact on free speech and the integrity of the Internet."
+  },
+  {
+    "chunk": 14,
+    "summary": "The legislation includes provisions that could undermine the integrity of the Web's architecture by incentivizing the use of shadow registration systems or relying solely on IP addresses. The proposed DNS blocking provisions are incompatible with the implementation of DNS Security Extensions (DNSSEC), which are promoted and supported by the federal government for national cybersecurity goals."
+  },
+  {
+    "chunk": 15,
+    "summary": "The legislation limits copyright owners' tools and provides the Attorney General with sole authority to seek court orders against search engines and Internet service providers, recognizing that many sectors rely on the Internet and invest in it. This proposal aims to protect the Internet while limiting the ability of copyright owners to seek legal action against service providers."
+  },
+  {
+    "chunk": 16,
+    "summary": "The manager's amendment to H.R. 3261, known as SOPA, includes several changes to align it more closely with the PROTECT IP Act, including adding additional savings clauses, removing the non-judicial \"written notification procedure,\" and revising the definition of a \"U.S.-directed site\" to exclude domestic websites."
+  },
+  {
+    "chunk": 17,
+    "summary": "The OPEN Act, introduced by Senators Wyden, Cantwell, and Moran, and Representative Darrell Issa, aims to amend the Tariff Act of 1930 to prohibit unfair trade practices related to the infringement of copyrights and trademarks on foreign websites. The new section 337A, \"Unfair Trade Practices Relating to Infringement of Copyrights and Trademarks By Certain Internet Sites,\" defines \"infringing activity\" as copyright infringement, circumvention of copyright protection systems, or the sale, distribution, or promotion of counterfeit marks. It excludes websites that comply with DMCA notice and takedown requests, qualify for a Section 512 DMCA safe harbor, or distribute non-infringing content and goods."
+  },
+  {
+    "chunk": 18,
+    "summary": "The OPEN Act, introduced in the Senate, empowers the ITC to investigate alleged violations of section 337A, which prohibits imports into the United States of goods that infringe on copyrighted or trademarked material. The ITC can only investigate websites with non-domestic domain names. The OPEN Act also requires the complainant to provide legal notices on the website and specifies that financial transaction providers and Internet advertising companies must be notified if there is a section 337A violation. The Senate version allows the President to disapprove of any ITC determination \"for policy reasons\" within 60 days, while the House version allows for disapproval at any time."
+  },
+  {
+    "chunk": 19,
+    "summary": "The OPEN Act allows the ITC to conduct section 337A proceedings electronically, enabling more cost-effective participation and potentially reducing frivolous petitions. The Attorney General can bring an action for injunctive relief against individuals who fail to comply with cease and desist orders, with a defense available if they lack the technical means to comply without undue economic burden."
+  },
+  {
+    "chunk": 20,
+    "summary": "The OPEN Act, unlike the PROTECT IP Act and SOPA, delegates responsibility for addressing online piracy and counterfeiting to the International Trade Commission, rather than relying on federal courts. Additionally, the OPEN Act does not extend immunity to Internet service providers and search engines, thereby avoiding the need for domain name system filtering."
+  }
+]

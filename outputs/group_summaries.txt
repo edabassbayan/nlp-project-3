@@ -1,0 +1,29 @@
+**Main Issue:**
+The Internet has become a significant contributor to the U.S. economy, generating 6% of the gross national product through intellectual property laws, but it has also led to significant copyright and trademark infringement, with nearly 24% of all Internet traffic being infringing.
+
+**Main Finding/Proposal:**
+The U.S. Government Accountability Office warns that it is difficult to precisely quantify the economy-wide impacts of piracy, but it is believed to be a serious problem. Proposed legislative measures include the PROTECT IP Act and the Stop Online Piracy Act, which aim to hold foreign websites accountable for piracy and counterfeiting, and authorize new enforcement mechanisms against domestic sites that facilitate infringing activities.
+
+**Main Issue:**
+The PROTECT IP Act, introduced as SOPA, aims to protect U.S. intellectual property rights by allowing the Attorney General to file civil actions against individuals or entities that operate websites dedicated to infringing activities. The bill also provides immunity to service providers for refusing to provide services to infringing sites and allows for the issuance of temporary restraining orders, preliminary injunctions, and injunctions against domain names used in the United States to access such sites.
+
+**Main Finding/Proposal:**
+Senator Wyden's hold on the PROTECT IP Act indicates his intention to object to any unanimous consent request to proceed with the bill. The Senate Judiciary Committee's hearing on June 22, 2011, discussed oversight of intellectual property law enforcement efforts, highlighting the need for careful consideration of such legislation. The Senate Judiciary Committee's hearing was followed by the filing of a written report by Senator Leahy on July 22, 2011, and the presentation of a cloture motion by Senator Reid on December 17, 2011, with a roll call vote scheduled for January 24, 2012.
+
+**Main Issue:**
+The proposed law, SOPA, aims to protect U.S. property by requiring internet service providers to take technical measures to prevent foreign infringing sites from being linked, served as a direct hypertext link, or completing payment transactions involving customers in the United States.
+
+**Main Finding/Proposal:**
+The U.S. Copyright Office has proposed SOPA, which would allow copyright holders to notify payment network providers and Internet advertising services if their sites are dedicated to the theft of U.S. property. These providers must take technical measures to prevent payment transactions or advertisements from involving sites dedicated to theft. If a counter notification is filed, the copyright holder can sue for injunctive relief, and if the court finds probable cause, it can issue a cease and desist order.
+
+**Main Issue:**
+The PROTECT IP Act and SOPA, if enacted, would require the appointment of an intellectual property attaché to each U.S. embassy in a country, potentially leading to the seizure of websites dedicated to infringing activities.
+
+**Main Finding/Proposal:**
+The legislation includes provisions that could undermine the integrity of the Web's architecture by incentivizing the use of shadow registration systems or relying solely on IP addresses. The proposed DNS blocking provisions are incompatible with the implementation of DNS Security Extensions (DNSSEC), which are promoted and supported by the federal government for national cybersecurity goals.
+
+**Main Issue:**
+The OPEN Act aims to amend the Tariff Act of 1930 to prohibit unfair trade practices related to the infringement of copyrights and trademarks on foreign websites.
+
+**Main Finding/Proposal:**
+The OPEN Act empowers the International Trade Commission (ITC) to investigate alleged violations of section 337A, which prohibits imports into the United States of goods that infringe on copyrighted or trademarked material. The ITC can only investigate websites with non-domestic domain names, and the OPEN Act requires the complainant to provide legal notices on the website and specifies that financial transaction providers and Internet advertising companies must be notified if there is a section 337A violation. The OPEN Act also allows the Attorney General to bring an action for injunctive relief against individuals who fail to comply with cease and desist orders, with a defense available if they lack the technical means to comply without undue economic burden.
